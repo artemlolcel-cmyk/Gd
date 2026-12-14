@@ -42,7 +42,7 @@ class $modify(PKDispatcher, CCKeyboardDispatcher) {
                         return true;
                     }
                     if (matches("key-remove", key) && pl->m_isPracticeMode) {
-                        pl->removeLastCheckpoint();
+                        pl->m_uiLayer->onDeleteCheck(nullptr);
                         return true;
                     }
                     if (matches("key-restart", key)) {
