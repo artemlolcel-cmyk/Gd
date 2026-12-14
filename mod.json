@@ -1,0 +1,21 @@
+{
+  "geode": "4.0.0",
+  "gd": {
+    "win": "2.2074",
+    "android": "2.2074",
+    "mac": "2.2074",
+    "ios": "2.2074"
+  },
+  "id": "user.pause-practice-keys",
+  "name": "Pause & Practice Keys",
+  "version": "v1.0.0",
+  "developer": "user",
+  "description": "Кейбинды: пауза, выход из паузы, чекпоинт в практике, удалить чекпоинт, рестарт.",
+  "settings": {
+    "key-pause":   { "type": "string", "name": "Пауза",             "default": "P", "match": "^(F([1-9]|1[0-2])|[A-Z0-9])$", "description": "Одна буква/цифра или F1-F12" },
+    "key-resume":  { "type": "string", "name": "Выйти из паузы",    "default": "O", "match": "^(F([1-9]|1[0-2])|[A-Z0-9])$" },
+    "key-place":   { "type": "string", "name": "Поставить чекпоинт","default": "Z", "match": "^(F([1-9]|1[0-2])|[A-Z0-9])$" },
+    "key-remove":  { "type": "string", "name": "Убрать чекпоинт",   "default": "X", "match": "^(F([1-9]|1[0-2])|[A-Z0-9])$" },
+    "key-restart": { "type": "string", "name": "Рестарт",           "default": "R", "match": "^(F([1-9]|1[0-2])|[A-Z0-9])$" }
+  }
+}
